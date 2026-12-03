@@ -148,10 +148,10 @@ Under this license, you are free to use, modify, and distribute the code for aca
 If you use this code, the WGAN-GP feature augmentation pipeline, or the BCI framework in your research, please cite it as follows:
 
 ```bibtex
-@masterthesis{DalRi2025BCI,
-  author       = {Dr. Giovanna Dal Rì, MD, BME},
+@mastersthesis{DalRi2025BCI,
+  author       = {Dal Rì, Giovanna},
   title        = {End-to-End BCI Pipeline with WGAN-GP Feature Augmentation and Exergame Actuator for Neurorecovery},
   school       = {Medicine and Biomedical Engineering (MedTec), Humanitas University and Politecnico di Milano},
   year         = {2025},
-  note         = {GitHub Repository: [https://github.com/DrGiovannaDalRi/Brain-Computer-Interface---Thesis]}
+  url          = {https://github.com/DrGiovannaDalRi/Brain-Computer-Interface---Thesis}
 }
